@@ -6,7 +6,7 @@ Welcome to the lazybones-mybatis-generator-plugin wiki!
 1. set UPDATE default value
 1. l10n(english, korean)
 
-# with maven
+# Running MyBatis Generator With Maven
 ## pom.xml
 
     <plugin>
