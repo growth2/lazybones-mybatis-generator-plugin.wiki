@@ -41,3 +41,6 @@ Welcome to the lazybones-mybatis-generator-plugin wiki!
     		</dependency>
     	</dependencies>
     </plugin>
+
+# To do
+1. custom javadoc format
